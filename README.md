@@ -9,3 +9,8 @@ I am a Foundation Year / Year 1 student studying Computer Science at Cambodia Ac
 - How LLMs predict the next token and can hallucinate facts or fake sources, and how to write clearer prompts with role, context, task, format, and constraints.
 - How to apply the four AI ethics principles (Fairness, Transparency, Accountability, Privacy) and verify AI answers against real sources I opened myself.
 - How to build a safe, honest GitHub portfolio using a repository, a Markdown README, and commits without exposing personal data or secrets.
+## Tools I used
+- GitHub
+- NotebookLM
+## Contact 
+Telegram : @sofifi1a
